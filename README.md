@@ -1,6 +1,6 @@
 # Comprehensive Data Structures Guide
 
-Welcome to the Data Structures Reference Guide! This repository serves as a foundational overview of the most common data structures used in computer science and software engineering. Whether you are implementing them from scratch in C++ or Java, or just brushing up on algorithm optimization, this guide breaks down the essentials.
+Welcome to the Data Structures Reference Guide! This repository just a personal notes serves as a foundational overview of the most common data structures used in computer science and software engineering. Whether you are implementing them from scratch in C++ or Java, or just brushing up on algorithm optimization, this guide breaks down the essentials.
 
 ## Table of Contents
 1. [Introduction to Complexity (Big O)](#introduction-to-complexity)
